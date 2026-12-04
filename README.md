@@ -13,9 +13,6 @@ APG-GS ChainMail is a source overlay for the SIBR Gaussian Viewer. It gives an u
 scene a deformation structure: a Gaussian graph receives a mouse-drag constraint, ChainMail propagates it through the
 neighbourhood, and a local deformation estimate updates each affected Gaussian's position, orientation, and scale.
 
-The repository preserves the earlier ChainMail research scope. The later OpenUSD, Isaac Sim, CUDA XPBD, and two-arm
-interaction runtime is released separately in [3dgs-isaac-sim-xpbd](https://github.com/minn-k/3dgs-isaac-sim-xpbd).
-
 ## Pipeline
 
 ~~~text
